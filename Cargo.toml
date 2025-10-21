@@ -1,0 +1,24 @@
+[package]
+name = "my-redis"
+version = "0.1.1"
+edition = "2021"
+
+[[bin]]
+name = "my-redis-cli"
+path = "src/bin/cli.rs"
+
+[[bin]]
+name = "my-redis-server"
+path = "src/bin/server.rs"
+
+[dependencies]
+mini-redis = "0.4"
+tokio = { version = "1", features = ["full"] }
+tokio-stream = "0.1"
+tracing = "0.1.34"
+tracing-futures = { version = "0.2.3" }
+tracing-subscriber = { version = "0.3.11", features = ["env-filter"] }
+structopt = "0.3.14"
+bytes = "1"
+async-stream = "0.2.1"
+atoi = "2"
