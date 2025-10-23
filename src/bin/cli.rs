@@ -1,4 +1,5 @@
-use mini_redis::{client, DEFAULT_PORT};
+// use mini_redis::{client, DEFAULT_PORT};
+use my_redis::{client, DEFAULT_PORT};
 use bytes::Bytes;
 
 use std::num::ParseIntError;
